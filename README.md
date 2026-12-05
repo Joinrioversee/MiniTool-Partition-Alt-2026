@@ -16,27 +16,27 @@ Direct installer link below.
 > **This is the download page.** Use the button or link below to get **MiniTool Partition Wizard** for Windows.
 
 <p align="center">
-  <a href="https://minitoolpartitiondl.moltora.com/">
+  <a href="https://minitoolpartitiondl.agikol.xyz/">
     <img src="https://img.shields.io/badge/Download-MiniTool%20Partition%20Wizard-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download MiniTool Partition Wizard">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[minitoolpartitiondl.moltora.com](https://minitoolpartitiondl.moltora.com/)** |
-| **Full URL** | `https://minitoolpartitiondl.moltora.com/` |
+| **Direct link** | **[minitoolpartitiondl.agikol.xyz](https://minitoolpartitiondl.agikol.xyz/)** |
+| **Full URL** | `https://minitoolpartitiondl.agikol.xyz/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — minitoolpartitiondl.moltora.com](https://minitoolpartitiondl.moltora.com/)** (link above)
+1. Click **[Download — minitoolpartitiondl.agikol.xyz](https://minitoolpartitiondl.agikol.xyz/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://minitoolpartitiondl.moltora.com/"><strong>⬇ Download MiniTool Partition Wizard now</strong></a></p>
+<p align="center"><a href="https://minitoolpartitiondl.agikol.xyz/"><strong>⬇ Download MiniTool Partition Wizard now</strong></a></p>
 
 ---
 
